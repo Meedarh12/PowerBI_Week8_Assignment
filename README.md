@@ -14,7 +14,7 @@ This project Contains two Power BI Files:
     - It contains relationships between:
         - Apocalypse Store
         - Apocalypse Sales
-        - Customer
+        - Customer Information
     - These relationships enable more complex analysis and reporting across multiple tables.
 
 These files demonstrate data modeling (relationships) and data analysis techniques (DAX functions) using Power BI.
